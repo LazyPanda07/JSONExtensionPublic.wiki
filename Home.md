@@ -15,11 +15,11 @@ Supported types:
 * UObject(passing as pointer)
 
 # Setters
-For Object set<type>. SetObjectPointer  
-For Array add<type>. AddObjectPointer  
+For JSON object Set&lt;type>, SetObjectPointer, Append&lt;type>  
+For JSON array Add&lt;type>, AddObjectPointer, Append&lt;type>ToArray  
 
 # Getters
-For Object get<type>. GetObjectPointer  
-For Array get<type>FromArray. GetObjectPointerFromArray  
+For JSON object Get&lt;type>, GetObjectPointer  
+For JSON array Get&lt;type>FromArray, GetObjectPointerFromArray  
 
 
