@@ -22,6 +22,50 @@ For JSON array Add&lt;type>, AddObjectPointer, Append&lt;type>ToArray
 For JSON object Get&lt;type>, GetObjectPointer  
 For JSON array Get&lt;type>FromArray, GetObjectPointerFromArray  
 
-# C++ Example
-![image](https://user-images.githubusercontent.com/40473939/205733748-4c81cb20-2b00-4372-9a49-f71fbf62f6db.png)
+# C++
+## Setup
+In your Game.build.cs add following  
+```PublicDependencyModuleNames.Add("JSONExtension");```
+After this step you will need to ```Generate Visual Studio project files```
+![image](https://user-images.githubusercontent.com/40473939/205985858-a8aaada9-b0a8-4d76-ac64-967307e1e370.png)
+
+## Include
+JSONData.h contains FJSONData and FJSONDataArray
+
+## Example
+```json
+{
+    "someString": "Some text here",
+    "someBool": true,
+    "someVector": [12.5, 14.7, 99.3],
+    "someArray": [
+        null,
+        15,
+        "text",
+        {
+            "key": "value",
+            "someInteger": 150
+        }
+    ]
+    "object": {
+        "key": "Another value",
+        "anotherInteger": 42
+    }
+}
+```
+
+```C++
+#include "JSONData.h"
+
+FJSONData example()
+{
+    return FJSONData().setString("someString", "Some text here").setBool(true).setVector({ 12.5, 14.7, 99.3 }).
+        setArray
+        (
+            "someArray",
+            FJSONArrayData().addNull().addInteger(15).addString("text").addObject(FJSONData().setString("key", "value").setInteger("someInteger", 150))
+        ).setObject("object", FJSONData().setString("key", "Another value").setInteger("anotherInteger", 42));
+}
+```
+
 
