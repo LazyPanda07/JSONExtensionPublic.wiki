@@ -63,7 +63,7 @@ After this step you will need to ```Generate Visual Studio project files```
 
 FJSONData example()
 {
-    return FJSONData().setString("someString", "Some text here").setBool(true).setVector({ 12.5, 14.7, 99.3 }).
+    return FJSONData().setString("someString", "Some text here").setBool("someBool", true).setVector({ 12.5, 14.7, 99.3 }).
         setArray
         (
             "someArray",
