@@ -25,8 +25,8 @@ For JSON array Get&lt;type>FromArray, GetObjectPointerFromArray
 # C++
 ## Setup
 In your Game.build.cs add following  
-```PublicDependencyModuleNames.Add("JSONExtension");```
-After this step you will need to ```Generate Visual Studio project files```
+```PublicDependencyModuleNames.Add("JSONExtension");```  
+After this step you will need to ```Generate Visual Studio project files```  
 ![image](https://user-images.githubusercontent.com/40473939/205985858-a8aaada9-b0a8-4d76-ac64-967307e1e370.png)
 
 ## Include
