@@ -55,6 +55,7 @@ After this step you will need to ```Generate Visual Studio project files```
 ```
 
 ## Blueprints
+![image](https://user-images.githubusercontent.com/40473939/206202841-45fec29a-1f7e-4431-925d-f8f71c29f1a1.png)
 
 
 ## C++
