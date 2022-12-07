@@ -46,7 +46,7 @@ After this step you will need to ```Generate Visual Studio project files```
             "key": "value",
             "someInteger": 150
         }
-    ]
+    ],
     "object": {
         "key": "Another value",
         "anotherInteger": 42
