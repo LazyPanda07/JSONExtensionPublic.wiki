@@ -1,5 +1,3 @@
-Welcome to the JSONExtensionPublic wiki!
-
 # Types
 Supported types:
 * Null
